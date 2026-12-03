@@ -1,0 +1,18 @@
+# Виртуальное окружение
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# База данных и дампы
+*.sqlite3
+db.json
+
+# Переменные окружения
+.env
+
+# IDE
+.vscode/
+.idea/
